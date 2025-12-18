@@ -1,16 +1,11 @@
-# ========================================
-#  FILE & FOLDER PENTING (JANGAN DI-COMMIT)
-# ========================================
-
-# Node modules (besar dan tidak perlu masuk git)
+# Node modules
 node_modules/
 
 # Environment variables
 Backend/.env
 
-# Jika manajemen_db adalah file, pakai yang ini:
-manajemen_db/
-Backend/src/config/db.js
-
-# VSCode personal settings
+# VSCode
 .vscode/
+
+# OS files
+.DS_Store
